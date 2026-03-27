@@ -73,3 +73,20 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+Content/WwiseAudio/ErebusWwiseProject/Erebus.crossover.validationcache
+Content/WwiseAudio/.cache
+Content/WwiseAudio/ErebusWwiseProject/.cache
+Content/WwiseAudio/GeneratedSoundBanks/Mac
+Platforms/Android
+Config/VisionOS
+Config/TVOS
+Config/LinuxArm64
+Config/Linux
+Config/IOS
+Config/Android
+
+# Wwise plugins - should be installed locally
+Plugins/_MACOSX
+Plugins/Wwise/
+Plugins/WwiseNiagara/
+Plugins/WwiseSoundEngine/
